@@ -1,3 +1,4 @@
+//mcdazed
 // by esteldunedain
 #include "script_component.hpp"
 
@@ -80,7 +81,7 @@ if (!hasInterface) exitWith {};
     true
 },
 {false},
-[7, [false, false, false]], false] call CBA_fnc_addKeybind; //6 Key
+[0, [false, false, false]], false] call CBA_fnc_addKeybind; // false
 
 ["ACE3 Weapons", QGVAR(SelectGrenadeOther), localize LSTRING(SelectGrenadeOther), {
     // Conditions: canInteract
@@ -93,7 +94,7 @@ if (!hasInterface) exitWith {};
     true
 },
 {false},
-[8, [false, false, false]], false] call CBA_fnc_addKeybind; //7 Key
+[0, [false, false, false]], false] call CBA_fnc_addKeybind; // false
 
 ["ACE3 Weapons", QGVAR(HolsterWeapon), localize LSTRING(HolsterWeapon), {
     // Conditions: canInteract
@@ -116,7 +117,7 @@ if (!hasInterface) exitWith {};
     true
 },
 {false},
-[11, [false, false, false]], false] call CBA_fnc_addKeybind; //0 Key
+[0, [false, false, false]], false] call CBA_fnc_addKeybind; // false
 
 ["ACE3 Vehicles", QGVAR(EngineOn), localize LSTRING(EngineOn), {
     // Conditions: canInteract
@@ -129,7 +130,7 @@ if (!hasInterface) exitWith {};
     true
 },
 {false},
-[3, [false, false, false]], false] call CBA_fnc_addKeybind; //2 Key
+[0, [false, false, false]], false] call CBA_fnc_addKeybind; // false
 
 ["ACE3 Vehicles", QGVAR(EngineOff), localize LSTRING(EngineOff), {
     // Conditions: canInteract
@@ -142,7 +143,7 @@ if (!hasInterface) exitWith {};
     true
 },
 {false},
-[2, [false, false, false]], false] call CBA_fnc_addKeybind; //1 Key
+[0, [false, false, false]], false] call CBA_fnc_addKeybind; // false
 
 ["ACE3 Vehicles", QGVAR(SelectMainGunNew), localize LSTRING(SelectMainGun), {
     // Conditions: canInteract
@@ -194,7 +195,7 @@ if (!hasInterface) exitWith {};
 //     true
 // },
 // {false},
-// [10, [false, false, false]], false] call CBA_fnc_addKeybind; //9 Key
+// [0, [false, false, false]], false] call CBA_fnc_addKeybind; // false
 
 ["ACE3 Vehicles", QGVAR(CollisionLights), localize LSTRING(CollisionLights), {
     // Conditions: canInteract
